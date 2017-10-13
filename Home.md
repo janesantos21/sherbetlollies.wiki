@@ -1,0 +1,15 @@
+**GET TO GREAT INSIGHTS ABOUT  SHERBET LOLLIES**
+
+Lollipops as one would say are as old as human’s in particular Asian and African societies who devised ways of nurturing candies by inserting fruit and nuts into honey to preserve them. They would enjoy these lollies later on by inserting sticks for licking and easy chewing.
+
+Sherbet is just to say an [old fashioned favorite lollipop for kids which can easily be made at home](http://www.thekitchn.com/how-to-make-a-classic-old-fashioned-cocktail-240338) by use of simple ingredients readily available at your pantry. There is this particular fizzy sherbet which is very simple to make. You only need icing sugar, patty pan, baking soda, powdered citric acid, tablespoon and teaspoon. The simple procedure to follow is by adding   to one tablespoon of citric acid mix with tablespoon of citric acid then you add teaspoonful of bicarbonate soda. Next procedure is to stir the mixture thoroughly and there you go! Your sherbet is ready and you are required to scoop the mixture with a clean spoon and put it in your each ingredient but take care not to add much of citric acid as you won’t like the sour taste of your home prepared lollipop.
+
+![sherbet lollies](http://i68.tinypic.com/t4tt06.jpg)
+
+Since the preparation of lollipops involves use of sugar, your just prepared lollipop has lots of energy since it has starch. The fizzing effect felt is caused by chemical reaction of acid and carbonates hence those bubbles are carbon dioxide gas. This magical fizzing combined with ice produces a powerful tasty feeling on your mouth leaving you aching for more that is why kids love sherbets.
+
+I am not saying that sherbets are only for kids, adults also enjoy taking lollipops especially on beaches. It has a deep root in Persia and northern England and adults find the fizzing and tangy so irresistible with the flavor and fizz going on in your tongue when placed on tip of the tongue.
+
+In a modern society where flavor and color are combined in marketing to attract and satisfy customer needs, these lollies have been blended just for that. Imagine a situation where you [woke up feeling like you need a blue sherbet lollies](https://celebrating.com.au/product/sherbet-lollies/) and there it is popping at the door waiting for you to just pick, that is exactly what is happening in a modern society. You can bet to get more out of these irresistible sherbet candies for your loved ones during birthday parties and fundraiser parties.
+
+According to Guinness book of records the largest sherbet lollipop was made in the year 2012 in California. It was chocolate flavored and stood over five feet tall weighing more than seven tones. That sounds awesome especially for those of us who like to party. But instead of just one gigantic lollipop we can design something of our own purely for parties. That will depend on the number of invited guests as well as the taste we desire. Make it yummy and leave your guests yearning for more. Now for health purpose after consuming sherbets be taking lots of vegetables. 
